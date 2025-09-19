@@ -1,0 +1,106 @@
+h1,
+h2,
+p {
+    text-align: center;
+}
+
+h1,
+h2 {
+    font-family: Impact, serif, 'Arial Narrow Bold', sans-serif;
+}
+
+h1 {
+    font-size: 40px;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+h2 {
+    font-size: 30px;
+    background-image: url();
+}
+
+hr {
+    height: 2px;
+    background-color: brown;
+    border-color: brown;
+}
+
+p {
+    font-style: italic;
+}
+
+body {
+    background-image: url("https://cdn.freecodecamp.org/curriculum/css-cafe/beans.jpg");
+    padding: 20px;
+}
+
+img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+.menu {
+
+    width: 80%;
+    background-color: burlywood;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    max-width: 500px;
+}
+
+.flavor,
+.dessert {
+    text-align: left;
+    width: 75%;
+    font-size: 18px;
+
+}
+
+.price {
+    text-align: right;
+    width: 25%;
+    font-size: 18px;
+}
+
+.item p {
+    display: inline-block;
+    margin-bottom: 5px;
+    margin-top: 5px;
+}
+
+.bottom-line {
+    margin-top: 25px;
+}
+
+/* FOOTER */
+
+footer {
+    font-size: 14px;
+}
+
+a {
+    color: black;
+}
+
+a:visited {
+    color: black;
+}
+
+a:hover {
+    color: brown;
+}
+
+a:active {
+    color: brown;
+}
+
+.address {
+    margin-bottom: 5px;
+}
